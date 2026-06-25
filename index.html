@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sivaranjani | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<nav>
+    <input type="checkbox" id="menu-toggle" />
+    <div class="logo">SIVARANJANI S</div>
+    <label for="menu-toggle" class="menu-icon">&#9776</label>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<style>
+#menu-toggle { display: none; }
+.menu-icon { display: none; cursor: pointer; font-size: 28px; user-select: none; }
+.nav-links { display: flex; gap: 18px; list-style: none; }
+
+@media (max-width: 768px) {
+    .menu-icon { display: block; }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        right: 18px;
+        background: whitesmoke;
+        padding: 12px 16px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        border-radius: 8px;
+        flex-direction: column;
+        align-items: flex-start;
+        z-index: 50;
+    }
+
+    
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .nav-links li a {
+        padding: 8px 0;
+        display: block;
+        color: rgb(18, 18, 221);
+        transition: color .18s ease; background: .18s ease;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a:focus {
+        color: #38bdf8;
+        background: rgba(56,189,248,0.08);
+        border-radius: 6px;
+        padding-left: 6px;
+        outline: none;
+    }
+}
+</style>
+
+<section id="home" class="hero">
+
+    <div class="hero-text">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Sivaranjani S</h1>
+
+        <h2>
+            Computer Science Engineering and Student
+        </h2>
+
+        <p>
+            Passionate about technology, coding and innovation.
+            Exploring opportunities to grow as a future software
+            engineer while continuously learning new technologies.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore My projects</a>
+            <a href="asserts.pdf/Sivaranjani_Senthil_Kumar_Resume (1).pdf" download class="btn2">Download CV</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="photo.jpg/WhatsApp Image 2026-06-19 at 12.44.49 PM.jpeg" alt="My photo">
+    </div>
+</section>
+
+<section id="about" class="section">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="card">
+
+        <p>
+            I am Sivaranjani, a Computer Science and Engineering student
+            with a strong interest in software development and emerging
+            technologies. Since my school days, I have been fascinated by
+            computers and problem-solving, which motivated me to pursue
+            engineering in Computer Science.
+        </p>
+
+        <p>
+            I possess foundational knowledge in Python, C, HTML and CSS.
+            I enjoy building creative projects, participating in technical
+            events and continuously improving my skills.
+        </p>
+
+    </div>
+</section>
+
+<section id="story" class="section">
+
+    <h2 class="title">My Story</h2>
+
+    <div class="card">
+
+        <p>
+            My journey into technology began during my school years.
+            I was always curious about how websites, applications and
+            software systems worked.
+        </p>
+
+        <p>
+            This curiosity inspired me to choose Computer Science
+            Engineering. Throughout my academic journey, I have
+            participated in hackathons, workshops and technical
+            activities that helped me develop confidence, teamwork
+            and problem-solving abilities.
+        </p>
+
+        <p>
+            My goal is to become a skilled software engineer who
+            contributes innovative solutions and creates meaningful
+            impact through technology.
+        </p>
+    </div>
+</section>
+
+<section id="education" class="section">
+
+    <h2 class="title">Education Journey</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-box">
+            <h3>B.E Computer Science and Engineering</h3>
+
+            <p>
+                Sri Venkateswaraa College of Technology<br>
+                CGPA:8.6<br>
+                2025-2029
+            </p>
+        </div>
+
+        <div class="timeline-box">
+            <h3>Higher Secondary Education</h3>
+
+            <p>
+                Percentage:90.8%<br>
+                S S K V Matric.Higher.Sec.school<br>
+                2024-2025
+            </p>
+        </div>
+        <div class="timeline-box">
+            <h3>SSLC(10th std)</h3>
+
+            <p>
+                Percentage:91.8%<br>
+                S S K V Matric.Higher.Sec.school<br>
+                2022-2023
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section">
+
+    <h2 class="title">Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <ul>
+                <li>Python</li>
+                <li>C Programming</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+
+            <h3>Web Development</h3>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Responsive Design</li>
+            </ul>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>Professional Skills</h3>
+
+            <ul>
+                <li>Communication</li>
+                <li>Leadership</li>
+                <li>Team Work</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="achievements" class="section">
+    <h2 class="title">Achievements</h2>
+    <div class="stats">
+        <div class="stat-box">
+            <h3>Hackathon winner</h3>
+            <p>Third prize for IOT Based Smartwaste Dustbin</p>
+        </div>
+    </div>
+</section>
+
+<section id="certifications" class="section">
+    <h2 class="title">Certifications</h2>
+    <div class="certificate-container">
+        <div class="certificate-card">
+            Python course - kaggle
+        </div>
+
+        <div class="certificate-card">
+            Masterclass in Data Analytics - NoviTech R&D Pvt. Ltd.
+        </div>
+
+        <div class="certificate-card">
+            Completed Senior English Typing
+        </div>
+
+        <div class="certificate-card">
+            Hackathon Participation Certificate
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2 class="title">Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <h3>IOT Based Smartwaste Dustbin</h3>
+            <p>
+                Application of Internet Of Things(IOT) <br>
+            </p>
+            <div><img src="projectphotos.jpg/ChatGPT Image Jun 22, 2026, 11_53_38 AM.png"  height="300px" width="300px" ></div>
+        </div>
+
+        <div class="project-card">
+            <h3>HealTree</h3>
+            <p>
+                AI Based urban tree monitoring system
+                <div><img src="projectphotos.jpg/ChatGPT Image Jun 22, 2026, 12_22_27 PM.png"  height="300px" width="300px" ></div>
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="location" class="section">
+    <h2 class="title">Location</h2>
+    <div class="location">
+        <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.114689457128!2d79.70298757531756!3d12.83586468746712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52c25783c217f7%3A0xbd2ab6cf59343ae4!2sKanchipuram%20Bus%20Stand%20Rd%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1782207572890!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+<section id="contact" class="section">
+    <h2 class="title">Get In Touch</h2>
+    <div class="contact-info">
+        <ul>
+            <li>
+            <p>Email:
+                <a href="mailto: sivaranjani191207@gmail.com">sivaranjani191207@gmail.com</a><br>
+            </p>
+            </li>
+            <li>
+                <p>Phone:
+                    <a href="tel:+91 7806830782">+91 7806830782</a>
+                </p>
+            </li>
+            <li>
+                <p>LinkedIn:
+                    <a href="https://www.linkedin.com/in/sivaranjani-s-50793638b" target="_blank">
+                    My linkedin profile
+                    </a>
+                </p>
+            </li>
+    </div>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+
+        <textarea rows="6"
+        placeholder="Your Message"></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+    </form>
+
+</section>
+
+<footer>
+
+    <h3>Sivaranjani</h3>
+
+    <p>
+        Computer Science Engineering Student |
+        Future Software Engineer
+    </p>
+
+    <p>
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>
